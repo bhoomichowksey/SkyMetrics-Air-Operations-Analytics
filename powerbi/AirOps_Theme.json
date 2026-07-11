@@ -1,0 +1,61 @@
+{
+  "name": "Air Operations Professional",
+  "dataColors": [
+    "#378ADD",
+    "#1D9E75",
+    "#D85A30",
+    "#BA7517",
+    "#534AB7",
+    "#D4537E",
+    "#5F5E5A",
+    "#639922"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#2C2C2A",
+  "tableAccent": "#378ADD",
+  "good": "#1D9E75",
+  "neutral": "#BA7517",
+  "bad": "#E24B4A",
+  "maximum": "#185FA5",
+  "center": "#F1EFE8",
+  "minimum": "#E6F1FB",
+  "null": "#B4B2A9",
+  "textClasses": {
+    "callout": { "fontSize": 32, "fontFace": "Segoe UI Semibold", "color": "#2C2C2A" },
+    "title": { "fontSize": 14, "fontFace": "Segoe UI Semibold", "color": "#2C2C2A" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#5F5E5A" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#5F5E5A" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": false }],
+        "outspacePane": [{ "backgroundColor": { "solid": { "color": "#FAFAFA" } } }]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [{ "color": "#2C2C2A", "fontSize": 28, "fontFamily": "Segoe UI Semibold" }],
+        "categoryLabels": [{ "color": "#5F5E5A", "fontSize": 11 }]
+      }
+    },
+    "multiRowCard": {
+      "*": {
+        "card": [{ "outlineColor": { "solid": { "color": "#E1E0D9" } }, "outlineWeight": 1 }]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "categoryAxis": [{ "gridlineStyle": "none" }],
+        "valueAxis": [{ "gridlineColor": { "solid": { "color": "#E1E0D9" } } }]
+      }
+    },
+    "columnChart": {
+      "*": {
+        "categoryAxis": [{ "gridlineStyle": "none" }],
+        "valueAxis": [{ "gridlineColor": { "solid": { "color": "#E1E0D9" } } }]
+      }
+    }
+  }
+}
